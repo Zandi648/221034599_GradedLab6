@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registration Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+      
+        max-width: 500px;
+        margin: 30px auto;
+      }
+      fieldset {
+        background: #007bff;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      input {
+        display: block;
+        background: #007bff;
+        margin: 10px 0;
+        padding: 8px;
+        width: 100%;
+      }
+      input[type="submit"] {
+        background: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      input[type="submit"]:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="/protectaccess" method="post">
+      <fieldset>
+        <label>Name</label>
+        <input type="text" name="name" />
+
+        <label>Password</label>
+        <input type="text" name="pw" />
+
+        <label>ID number</label>
+        <input type="text" name="IDnumber" />
+      </fieldset>
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
